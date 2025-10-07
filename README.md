@@ -1,2 +1,2 @@
-# La documentation du site Burgit
-## Technologies utilisées : HTML
+# Documentation du site vitrine Burgit
+## Technologies utilisées : HTML et CSS
